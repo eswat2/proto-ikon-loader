@@ -8,5 +8,6 @@ allowBuilds:
   'proto-tailwindcss-clrs': true
 
 minimumReleaseAgeExclude:
-  - '@stencil/core@4.45.5'
-  - proto-ikons-wc@0.1.119
+  - '@eslint/config-array@0.23.7'
+  - '@stencil/core@4.45.6'
+  - eslint@10.16.0
