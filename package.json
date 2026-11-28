@@ -30,11 +30,11 @@
   },
   "dependencies": {
     "@stencil/core": "4.45.6",
-    "proto-ikons-wc": "0.1.119"
+    "proto-ikons-wc": "0.1.120"
   },
   "devDependencies": {
     "bumpp": "12.3.0",
-    "cspell": "10.5.2",
+    "cspell": "10.6.0",
     "eslint": "10.16.0",
     "only-allow": "1.2.2",
     "prettier": "3.10.1",
