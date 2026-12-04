@@ -30,7 +30,7 @@
   },
   "dependencies": {
     "@stencil/core": "4.45.6",
-    "proto-ikons-wc": "0.1.121"
+    "proto-ikons-wc": "0.1.122"
   },
   "devDependencies": {
     "bumpp": "12.3.0",

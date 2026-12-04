@@ -9,4 +9,4 @@ allowBuilds:
 
 minimumReleaseAgeExclude:
   - prettier@3.10.2
-  - proto-ikons-wc@0.1.121
+  - proto-ikons-wc@0.1.121 || 0.1.122

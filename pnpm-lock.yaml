@@ -12,8 +12,8 @@ importers:
         specifier: 4.45.6
         version: 4.45.6
       proto-ikons-wc:
-        specifier: 0.1.121
-        version: 0.1.121
+        specifier: 0.1.122
+        version: 0.1.122
     devDependencies:
       bumpp:
         specifier: 12.3.0
@@ -749,8 +749,8 @@ packages:
     engines: {node: '>=14'}
     hasBin: true
 
-  proto-ikons-wc@0.1.121:
-    resolution: {integrity: sha512-a2VpQHBPtAMznLwPM9JDheYE+fJHJ3PTlAo2YxjaR1sViys9MZZaNfjeBmEUg0JwZfYvjnleKW7DQvHo0wGTBQ==}
+  proto-ikons-wc@0.1.122:
+    resolution: {integrity: sha512-4nTqjDB+qN6w0CBk7MS/vrNlpNlX/VWT4rNH9tVAWMe+nDmov2xLBtbpAnAnzx5LnvbRf6wxIy7S+BN7QaenMA==}
 
   punycode@2.3.1:
     resolution: {integrity: sha512-vYt7UD1U9Wg6138shLtLOvdAu+8DsC/ilFtEVHcH+wydcSpNE20AfSOduf6MkRFahL5FY7X1oU7nKVZFtfq8Fg==}
@@ -1562,7 +1562,7 @@ snapshots:
 
   prettier@3.10.2: {}
 
-  proto-ikons-wc@0.1.121:
+  proto-ikons-wc@0.1.122:
     dependencies:
       '@stencil/core': 4.45.6
 
